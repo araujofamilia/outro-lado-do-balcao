@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01X9HD6QHX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01X9HD6QHX');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessoria de imprensa: o jornalista do outro lado do balcão</title>
+    <meta name="description" content="Pesquisas, documentos e casos, antigos e de agora, sobre a relação entre quem divulga e quem apura. Nova leva toda semana, da disciplina Jornalismo e Assessoria de Imprensa da PUC-Campinas.">
+    <link rel="canonical" href="https://araujofamilia.github.io/outro-lado-do-balcao/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artur Araujo">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://araujofamilia.github.io/outro-lado-do-balcao/">
+    <meta property="og:title" content="Assessoria de imprensa: o jornalista do outro lado do balcão">
+    <meta property="og:description" content="Pesquisas, documentos e casos, antigos e de agora, sobre a relação entre quem divulga e quem apura. Nova leva toda semana, da disciplina Jornalismo e Assessoria de Imprensa da PUC-Campinas.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Assessoria de imprensa: o jornalista do outro lado do balcão">
+    <meta name="twitter:description" content="Pesquisas, documentos e casos, antigos e de agora, sobre a relação entre quem divulga e quem apura. Nova leva toda semana, da disciplina Jornalismo e Assessoria de Imprensa da PUC-Campinas.">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #EEEEEE;
+            --card: #FFFFFF;
+            --ink: #12141C;
+            --muted: #5A6474;
+            --accent: #8A2C3B;
+            --accent-strong: #6B1F2C;
+            --accent-soft: #F6E6E8;
+            --line: #D6D6D6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+            background-size: 22px 22px;
+            color: var(--ink);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+        }
+
+        .tagline {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            background: var(--accent);
+            margin-left: 0.35em;
+            vertical-align: text-bottom;
+            animation: blink 1.1s steps(1) infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor { animation: none; }
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.15;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 660px;
+        }
+
+        .subtitle a, .intro a, footer a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            background: var(--accent-soft);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 0.5rem 0.9rem;
+            font-size: 0.82rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog-atual,
+        .changelog-anteriores,
+        .changelog-contador {
+            flex-basis: 100%;
+            line-height: 1.55;
+        }
+
+        .changelog-anteriores summary {
+            cursor: pointer;
+            color: var(--accent-strong);
+            font-weight: 600;
+        }
+
+        .changelog-anteriores p {
+            margin-top: 0.75rem;
+        }
+
+        .changelog-contador {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            color: var(--muted, #666);
+        }
+
+        .changelog-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-strong);
+            background: var(--card);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .hit-counter-inline {
+            margin-left: 0.4rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .hit-counter-inline img {
+            vertical-align: middle;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem 1.5rem;
+        }
+
+        .stat-number {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            max-width: 200px;
+        }
+
+        .intro {
+            margin-bottom: 1.5rem;
+            max-width: 720px;
+        }
+
+        .toolbar {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        #search-input {
+            width: 100%;
+            padding: 0.8rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: var(--ink);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--bg);
+        }
+
+        #search-input::placeholder {
+            color: #9AA5B1;
+        }
+
+        #search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(122, 78, 20, 0.15);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .chip:hover {
+            border-color: var(--accent);
+        }
+
+        .chip[aria-pressed="true"] {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .chip:focus-visible, a:focus-visible, .back-to-top:focus-visible {
+            outline: 3px solid rgba(122, 78, 20, 0.4);
+            outline-offset: 2px;
+        }
+
+        .grupo {
+            margin-bottom: 3rem;
+        }
+
+        .grupo h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .grupo-desc {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .caso {
+            background: var(--card);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            scroll-margin-top: 1rem;
+        }
+
+        .caso:target {
+            box-shadow: 0 0 0 3px rgba(122, 78, 20, 0.28);
+        }
+
+        .caso h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 600;
+            line-height: 1.35;
+            margin-bottom: 0.8rem;
+        }
+
+        .caso p {
+            margin-bottom: 0.8rem;
+        }
+
+        .case-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .case-meta a, .case-sources a, .caso p a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .case-meta a:hover, .case-sources a:hover, .caso p a:hover, .subtitle a:hover, .intro a:hover, footer a:hover {
+            color: var(--accent);
+        }
+
+        .caso .case-sources {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+        }
+
+        .fecho {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--line);
+            font-size: 0.9rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .back-to-top:hover {
+            opacity: 0.85;
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+        }
+        .leia-tambem, .autor { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; }
+        .leia-tambem { border-left: 3px solid var(--accent); }
+        .leia-tambem .rotulo, .autor .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .leia-tambem h3, .autor h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 600; margin-bottom: 0.6rem; }
+        .leia-tambem p, .autor p { margin-bottom: 0.8rem; }
+        .leia-tambem p:last-child, .autor p:last-child { margin-bottom: 0; }
+        .leia-tambem a, .autor a, .meta a { color: var(--accent-strong); text-underline-offset: 2px; }
+        .leia-tambem a:hover, .autor a:hover, .meta a:hover { color: var(--accent); }
+
+    
+        .ver-imagem { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin:0.6rem 0 1rem; font-size:0.85rem; }
+        .ver-imagem span { font-family:'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+        .ver-imagem a { display:inline-block; background:var(--accent-soft); color:var(--accent-strong); border:1px solid var(--accent); border-radius:999px; padding:0.25rem 0.8rem; text-decoration:none; font-weight:500; }
+        .ver-imagem a:hover { background:var(--accent); color:#fff; }
+        .fotos { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.8rem; margin:0.8rem 0 1.2rem; }
+        .fotos figure, figure.diagrama { margin:0; }
+        .fotos img { width:100%; height:220px; object-fit:cover; border-radius:6px; border:1px solid var(--line); display:block; background:var(--line); }
+        figure.diagrama { margin:1rem 0 1.2rem; }
+        .fotos figcaption, figure.diagrama figcaption { font-size:0.78rem; color:var(--muted); margin-top:0.35rem; line-height:1.4; }
+        .fotos figcaption a { color:var(--muted); }
+    
+        .manchete { background: var(--accent-soft); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+        .manchete .rotulo, .leia-tambem .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .manchete p { font-size: 1.05rem; }
+        .manchete a { color: var(--accent-strong); text-underline-offset: 2px; }
+        h3.subgrupo { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 600; margin: 2rem 0 1rem; }
+        .tabela-rolagem { overflow-x: auto; margin-bottom: 2rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        th, td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+        th { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); background: var(--accent-soft); }
+        tr:last-child td { border-bottom: none; }
+        td a { color: var(--accent-strong); text-underline-offset: 2px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="tagline">Jornalismo e Assessoria de Imprensa · achados da semana<span class="cursor" aria-hidden="true"></span></div>
+            <h1>Assessoria de imprensa: o jornalista do outro lado do balcão</h1>
+            <p class="subtitle">Pesquisas, documentos, casos e leituras, antigos e de agora, sobre a relação entre quem divulga e quem apura. Toda semana, uma nova leva, conferida em fonte e com o link para você ver com os próprios olhos.</p>
+            <div class="meta"><strong><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Artur Araújo</a></strong> · Jornalismo, PUC-Campinas · <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">professorarturaraujo.com</a><br>Primeira leva em 17 de dezembro de 2026</div>
+            <div class="changelog">
+                <span class="changelog-label">O que mudou</span>
+                <div class="changelog-atual">17 de dezembro de 2026: primeira leva, com oito achados: a pesquisa portuguesa "Do Outro Lado da Mesa", os números da Muck Rack, as seis perguntas de "Cadê a história?", a Declaração de Princípios de Ivy Lee (1906), a página do Polymarket que mudou de nome, o "no momento" da Amazon, o "pegos de surpresa" do Instituto Homem Pantaneiro e o show de Shakira em Balneário Camboriú; e oito leituras, de Vasco Ribeiro a Molotch e Lester.</div>
+                <div class="changelog-contador">
+                    <span class="hit-counter-inline">
+                    <img src="https://hits.sh/araujofamilia.github.io/outro-lado-do-balcao/.svg?style=flat-square&amp;label=leituras&amp;color=0e1420&amp;labelColor=8a2c3b" alt="Número de leituras desta página" width="70" height="20" loading="lazy">
+                    </span>
+                </div>
+            </div>
+            <div class="hero-stats"><div class="stat"><div class="stat-number" id="stat-rodadas">...</div><div class="stat-label">Levas semanais</div></div><div class="stat"><div class="stat-number" id="stat-achados">...</div><div class="stat-label">Achados conferidos</div></div><div class="stat"><div class="stat-number" id="stat-leituras">...</div><div class="stat-label">Leituras indicadas</div></div></div>
+        </header>
+
+        <main>
+            <p class="intro">No Brasil, quem trabalha em assessoria de imprensa quase sempre é jornalista: mudou de lado no balcão, mas não de ofício. Esta página reúne o que ajuda a entender esse trabalho: o que as redações esperam, o que as irrita, os casos em que a comunicação funcionou e aqueles em que quebrou. Cada leva traz achados (o que é, por que importa, onde ler) e leituras para ir mais fundo (o que é, o que defende, onde ler). A página acompanha a disciplina Jornalismo e Assessoria de Imprensa, na PUC-Campinas, mas é aberta a quem se interessar.</p>
+
+            <section class="grupo rodada" id="leva-2026-12-17">
+                <h2>17 de dezembro de 2026</h2>
+                <p class="grupo-desc">Primeira leva: quanto a redação depende da assessoria, onde a relação quebra, de onde veio a promessa de dar notícia, e não anúncio, e o que a teoria diz sobre isso.</p>
+                <p class="ver-imagem"><span>No blog:</span> <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/2026/12/24/o-reporter-depende-da-assessoria-e-descarta-o-que-erra-o-alvo/">O repórter depende da assessoria e descarta o que erra o alvo</a></p>
+
+                <div class="manchete">
+                    <div class="rotulo">Destaque da semana</div>
+                    <p>Uma pesquisa com 643 jornalistas portugueses se chama, literalmente, <strong>"Do Outro Lado da Mesa"</strong>. Todos já publicaram notícia nascida de sugestão de assessoria, mas 72% prefeririam receber metade dos contatos, desde que mais certeiros, e 64% dizem receber comunicados com cara de escritos por inteligência artificial. Quando a pergunta foi o que um assessor nunca deveria fazer, a resposta mais curta coube numa palavra: "Mentir". <a href="#outro-lado-da-mesa">Leia o achado</a>.</p>
+                </div>
+
+                <h3 class="subgrupo">Os achados</h3>
+                <div class="tabela-rolagem">
+                <table>
+                    <thead><tr><th>Achado</th><th>Tema</th><th>Quando</th></tr></thead>
+                    <tbody>
+                        <tr><td><a href="#outro-lado-da-mesa">Do Outro Lado da Mesa: 643 jornalistas avaliam os assessores</a></td><td>Os dois lados do balcão</td><td>Novembro de 2026</td></tr>
+                        <tr><td><a href="#muck-rack">86% e 88%: a contradição que não é contradição</a></td><td>O que é notícia para o repórter</td><td>Março de 2026</td></tr>
+                        <tr><td><a href="#cade-a-historia">Cadê a história? Seis perguntas antes de mandar a sugestão</a></td><td>Release e pauta</td><td>Dezembro de 2026</td></tr>
+                        <tr><td><a href="#ivy-lee">Ivy Lee e a promessa de 1906: notícias, não anúncios</a></td><td>História da assessoria</td><td>1906 a 1914</td></tr>
+                        <tr><td><a href="#polymarket">A página que mudou de nome depois da pergunta do repórter</a></td><td>Limites éticos</td><td>Setembro de 2026</td></tr>
+                        <tr><td><a href="#no-momento">"No momento", ninguém quer comentar</a></td><td>Atendimento à imprensa</td><td>Novembro de 2026</td></tr>
+                        <tr><td><a href="#pegos-de-surpresa">"Fomos meio que pegos de surpresa"</a></td><td>As primeiras horas de uma crise</td><td>Dezembro de 2026</td></tr>
+                        <tr><td><a href="#shakira">Shakira em Balneário Camboriú: duas versões do mesmo dia</a></td><td>Gestão de crise</td><td>Dezembro de 2026, em andamento</td></tr>
+                    </tbody>
+                </table>
+                </div>
+
+                <article class="caso achado" id="outro-lado-da-mesa">
+                    <div class="case-meta">Os dois lados do balcão · Portugal, novembro de 2026</div>
+                    <h3>Do Outro Lado da Mesa: 643 jornalistas avaliam os assessores</h3>
+                    <p><strong>O que é.</strong> Entre 26 de outubro e 17 de novembro de 2026, a agência portuguesa Pressmedia ouviu 643 jornalistas de Portugal no inquérito (lá, pesquisa se diz inquérito) "Do Outro Lado da Mesa", noticiado pelo jornal ECO em 19 de novembro. Todos os entrevistados já publicaram ao menos uma notícia nascida de sugestão de assessoria. Mas 72% prefeririam receber metade dos contatos, desde que mais certeiros; 54% já deixaram cair uma história por causa do jeito como ela foi apresentada; 70% acham que já há mais assessores do que jornalistas no país; 42% acham que os gestores têm medo de dar entrevista; e 72% já sentiram pressão de empresa para mudar ou tirar uma notícia. O que mais irrita: o telefonema para saber se o e-mail chegou, o disparo para todo mundo, a proposta sem foto e o assessor que não aceita um "não". Perguntados sobre o que um assessor nunca deveria fazer, a resposta mais curta foi uma palavra: "Mentir".</p>
+                    <p><strong>Por que importa.</strong> A pesquisa mede os dois lados do mesmo balcão. A redação depende da assessoria (ninguém ali escapou de publicar uma sugestão) e, ao mesmo tempo, se defende dela: do excesso, da insistência, da pressão. A conta tem a ver com o modelo de negócio do jornalismo: as redações encolhem, as assessorias crescem, e cada repórter recebe mais propostas com menos tempo para lê-las. Nesse cenário, a única moeda do assessor é a credibilidade, e ela se perde de uma vez só. Há também um dado bem de agora: 64% dizem receber comunicados com cara de escritos por inteligência artificial, e 54% acham que esse texto perde credibilidade. O texto feito em série é o disparo em massa com outra roupa. Uma nota de leitura: em Portugal, "comunicado" é o que aqui chamamos de release.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://eco.sapo.pt/2026/11/19/jornalistas-querem-menos-contactos-e-mais-informacao-relevante/">ECO, 19/11/2026, Carla Borges Ferreira</a>.</p>
+                </article>
+
+                <article class="caso achado" id="muck-rack">
+                    <div class="case-meta">O que é notícia para o repórter · Estados Unidos, março de 2026</div>
+                    <h3>86% e 88%: a contradição que não é contradição</h3>
+                    <p><strong>O que é.</strong> O relatório anual State of Journalism 2026, da plataforma americana Muck Rack, ouviu 1.044 jornalistas entre 30 de janeiro e 2 de março de 2026 (897 respostas válidas, a maioria nos Estados Unidos). Para 86%, ao menos parte das suas matérias nasceu de sugestão de assessoria (o pitch, como se diz lá). E 88% apagam na hora a sugestão que não tem a ver com a área que cobrem. Para 78%, a pauta parece relevante quando afeta diretamente a comunidade do seu público. E 82% já usam ao menos uma ferramenta de inteligência artificial.</p>
+                    <p><strong>Por que importa.</strong> Os dois números parecem brigar, mas contam a mesma história: o repórter usa a assessoria e descarta a maior parte do que ela manda. A diferença está na relevância. Quem manda para todo mundo é apagado; quem conhece a editoria e o leitor do veículo vira fonte. Os números americanos repetem, quase sem tirar nem pôr, o que os jornalistas portugueses disseram no achado anterior: dois países, o mesmo recado.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.globenewswire.com/news-release/2026/3/19/3259178/0/en/Muck-Rack-s-2026-State-of-Journalism-Report-Finds-82-of-Journalists-Use-AI.html">o anúncio do relatório, 19/03/2026</a> (em inglês) · <a target="_blank" rel="noopener noreferrer" href="https://muckrack.com/stateofjournalism/">o relatório completo, na Muck Rack</a>.</p>
+                </article>
+
+                <article class="caso achado" id="cade-a-historia">
+                    <div class="case-meta">Release e pauta · dezembro de 2026</div>
+                    <h3>Cadê a história? Seis perguntas antes de mandar a sugestão</h3>
+                    <p><strong>O que é.</strong> Na coluna "Assessoria de imprensa não é propaganda gratuita. Cadê a história?", publicada pelo site Younik em 2 de dezembro de 2026, Fernando Vítolo separa o material institucional (aniversário da empresa, posse de diretor, inauguração) da pauta. Mostra dois casos de antes e depois, o de uma empresa que lança uma ferramenta de inteligência artificial e o de uma construtora que lança um empreendimento, e propõe seis perguntas: o que aconteceu; por que isso importa agora; quem é afetado; há um personagem; há dado ou documento que sustente; a história continua de pé se o nome da empresa sair do primeiro parágrafo?</p>
+                    <p><strong>Por que importa.</strong> A sexta pergunta é a mais dura e a mais útil: se a notícia só existe por causa do nome do cliente, não é notícia, é anúncio. É a mesma linha que Ivy Lee traçou em 1906, no próximo achado. O autor também separa interesse público (o que afeta a vida das pessoas: economia, saúde, direitos) de interesse do público (o que prende a atenção ou responde a uma curiosidade legítima); os dois podem se encontrar, mas não são a mesma coisa. Fica um teste para qualquer release: passe cada fato pelas seis perguntas e veja o que sobra.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://younik.com.br/assessoria-de-imprensa-nao-e-propaganda-gratuita-cade-a-historia/">Younik, 02/12/2026, Fernando Vítolo</a>.</p>
+                </article>
+
+                <article class="caso achado" id="ivy-lee">
+                    <div class="case-meta">História da assessoria · Estados Unidos, 1906 a 1914</div>
+                    <h3>Ivy Lee e a promessa de 1906: notícias, não anúncios</h3>
+                    <p><strong>O que é.</strong> Na primavera de 1906 (no hemisfério norte), durante uma greve nas minas de antracito da Pensilvânia, o ex-repórter Ivy Lee, contratado pelos donos das minas, mandou aos editores dos jornais uma Declaração de Princípios. O texto avisava que aquele não era um escritório secreto de imprensa, que todo o trabalho era feito às claras e que o objetivo era fornecer notícias. Meses depois, em 28 de outubro de 1906, um trem da West Jersey and Seashore Railroad, ligada à Pennsylvania Railroad, caiu de uma ponte a caminho de Atlantic City, e 53 pessoas morreram. A ferrovia costumava barrar repórteres nos acidentes. Lee convenceu a empresa a fazer o contrário: contar o que se sabia antes que as versões corressem. O comunicado foi publicado pelo New York Times e costuma ser apontado como o primeiro release da história.</p>
+                    <p><strong>Por que importa.</strong> A declaração de Lee é a certidão de nascimento ética da assessoria de imprensa moderna: informação rápida, exata e às claras, em vez de propaganda disfarçada de notícia. Mas a história não é só de heróis. Em 1914, Lee foi trabalhar para os Rockefeller depois do massacre de Ludlow, no Colorado, quando a repressão a uma greve numa mina da família matou mulheres e crianças. A missão era limpar a imagem dos patrões, e os críticos passaram a chamá-lo de "Poison Ivy" (hera venenosa). Promessa e prática nem sempre andaram juntas, e é essa tensão que a disciplina estuda. Lee também não começou do zero: o pesquisador português Vasco Ribeiro, analisando jornais e revistas americanos de 1830 a 1914, mostrou que os press agents já faziam esse trabalho, e já carregavam má fama, quase um século antes dele. No Brasil, o caminho foi outro. Depois de décadas em que a comunicação oficial se confundiu com propaganda (o Departamento de Imprensa e Propaganda, o DIP, criado no Estado Novo em 1939, é o exemplo mais lembrado), a assessoria de imprensa virou terreno de jornalistas. Daí o nome desta página: aqui, quem assessora quase sempre é um jornalista do outro lado do balcão.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.unicentro.br/rbhm/ed08/artigos/01.pdf">Vasco Ribeiro, "Os press agents como pioneiros da assessoria de imprensa", Revista Brasileira de História da Mídia, 2015</a> · <a target="_blank" rel="noopener noreferrer" href="https://billypenn.com/2023/11/05/ivy-lee-jersey-shore-train-crash-press-release/">Billy Penn, sobre o acidente de 1906 e o primeiro release</a> (em inglês) · <a target="_blank" rel="noopener noreferrer" href="https://www.pbs.org/wgbh/americanexperience/features/rockefellers-ludlow">PBS, documentos sobre o massacre de Ludlow</a> (em inglês).</p>
+                </article>
+
+                <article class="caso achado" id="polymarket">
+                    <div class="case-meta">Limites éticos · setembro de 2026</div>
+                    <h3>A página que mudou de nome depois da pergunta do repórter</h3>
+                    <p><strong>O que é.</strong> Uma reportagem de Jeniffer Mendonça e do Núcleo Jornalismo, publicada pela Agência Pública e republicada pelo ICL Notícias em 3 de setembro de 2026, mostrou o site de apostas Polymarket promovendo no Brasil apostas sobre as eleições, embora a oferta e a divulgação da plataforma estejam vedadas no país desde 24 de abril de 2026. A FSB Comunicação, uma das maiores agências de comunicação do país, que passou a atender a empresa em 2026, confirmou ao Núcleo que o perfil @polymarketbrasil era dela. Logo depois das perguntas, em 2 de setembro, o perfil trocou de nome para @polymarketportugues. Em nota, a empresa disse que não comentaria parcerias, campanhas, influenciadores e conteúdos específicos.</p>
+                    <p><strong>Por que importa.</strong> A troca de nome respondeu às perguntas melhor do que qualquer nota, e virou parte da notícia. É o oposto da promessa de Ivy Lee: em vez de abrir a informação, a reação foi apagar o rastro. A lição vale para qualquer cliente: tudo o que se faz depois da pergunta do repórter também é resposta, e o repórter registra. O caso interessa aqui como conduta de comunicação, não pelo partido ou candidato de ninguém.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://iclnoticias.com.br/apesar-de-proibicao-polymarket-promove-apostas/">ICL Notícias, 03/09/2026, reportagem do Núcleo publicada pela Agência Pública</a>.</p>
+                </article>
+
+                <article class="caso achado" id="no-momento">
+                    <div class="case-meta">Atendimento à imprensa · novembro de 2026</div>
+                    <h3>"No momento", ninguém quer comentar</h3>
+                    <p><strong>O que é.</strong> Em reportagem de 30 de novembro de 2026, Maira Escardovelli, da Agência Pública, mostrou a pressão da Amazon sobre o relator do PL 4.675/2025, o projeto que regula os mercados digitais no Brasil. Procurada, a assessoria da Amazon respondeu que "no momento" não iria se posicionar e sugeriu que a repórter procurasse duas entidades do setor, o Conselho Digital e a ALAI. A Meta disse que não iria comentar, e o Conselho Digital também preferiu não comentar.</p>
+                    <p><strong>Por que importa.</strong> Não comentar é um direito e, às vezes, a melhor saída. Mas tem custo: a matéria sai do mesmo jeito, e a versão do outro lado fica sozinha no texto. Mandar o repórter para a entidade do setor pode ser legítimo, quando ela fala de fato pelo conjunto das empresas, ou pode ser só um jeito de empurrar a pergunta para longe. Três recusas seguidas numa mesma reportagem também dizem algo ao leitor. A pergunta que fica para quem assessora: dava para responder alguma coisa sem expor o cliente?</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://apublica.org/2026/11/pl-das-big-techs-amazon-pressionou-relator-de-projeto-que-regula-mercados-digitais/">Agência Pública, 30/11/2026, Maira Escardovelli</a>.</p>
+                </article>
+
+                <article class="caso achado" id="pegos-de-surpresa">
+                    <div class="case-meta">As primeiras horas de uma crise · dezembro de 2026</div>
+                    <h3>"Fomos meio que pegos de surpresa"</h3>
+                    <p><strong>O que é.</strong> Em 15 de dezembro de 2026, o Campo Grande News noticiou, em reportagem de Bruna Marques, uma operação da Polícia Federal que teve entre os alvos o Instituto Homem Pantaneiro, de Corumbá (MS), numa apuração sobre suposta apropriação de terras da União na Serra do Amolar. Procurada, a assessoria do instituto respondeu à repórter: "Também estou tentando compreender a situação. Fomos meio que pegos de surpresa". E disse que iria ao local antes de dar uma posição oficial.</p>
+                    <p><strong>Por que importa.</strong> A frase é sincera e, ao mesmo tempo, mostra o que falta nas primeiras horas de uma crise: a nota de espera, um texto curto que reconhece o fato, diz o que a organização está fazendo para entendê-lo e promete voltar com informação. Sem ela, a fala improvisada vira a posição da instituição na matéria. A investigação está em curso e ninguém foi julgado; o caso interessa aqui só pelo que ensina sobre a resposta à imprensa.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.campograndenews.com.br/brasil/cidades/instituto-homem-pantaneiro-e-alvo-de-operacao-da-pf-que-investiga-grilagem">Campo Grande News, 15/12/2026, Bruna Marques</a>.</p>
+                </article>
+
+                <article class="caso achado" id="shakira">
+                    <div class="case-meta">Gestão de crise · dezembro de 2026, caso em andamento</div>
+                    <h3>Shakira em Balneário Camboriú: duas versões do mesmo dia</h3>
+                    <p><strong>O que é.</strong> A 15 dias do Réveillon, as produtoras DMDL e Kalor deixaram a produção do show de Shakira em Balneário Camboriú (SC). Parte da imprensa deu "show cancelado". Em 16 de dezembro de 2026, a Prefeitura soltou nota oficial dizendo que não recebeu, em nenhum momento, comunicação oficial de cancelamento; que não contratou a cantora (só autorizou o uso da praia); que acionou o Procon por causa dos ingressos; e que prevê multa de R$ 1.886.999,98 (30% da contrapartida) e retenção de R$ 6.289.999,92 destinados aos fogos, com possível declaração de inidoneidade da DMDL (o que a impediria de contratar com o poder público). Junto, divulgou uma linha do tempo de 17 de novembro a 16 de dezembro.</p>
+                    <p><strong>Por que importa.</strong> Duas manchetes do mesmo dia, "cancelado" e "Prefeitura nega cancelamento", mostram a nota oficial disputando o enquadramento do fato, isto é, a moldura com que ele chega ao leitor. A Prefeitura usou dois recursos clássicos da comunicação de crise: a linha do tempo, que mostra o que foi feito e quando, e a delimitação de responsabilidade ("não contratamos a cantora"). O desfecho ainda está aberto e volta numa próxima leva.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://ndmais.com.br/cultura/produtoras-abandonam-show-de-shakira-em-balneario-camboriu-a-15-dias-do-reveillon-e-prefeitura-cobra-garantias/">ND+, 16/12/2026, Larissa Dalberto</a> · <a target="_blank" rel="noopener noreferrer" href="https://jornalrazao.com/entretenimento/shakira-balneario-camboriu-show-cancelado-procon">Jornal Razão, a manchete do "cancelado"</a>.</p>
+                </article>
+
+                <h3 class="subgrupo" id="leituras-2026-12-17">Leituras da semana</h3>
+                <p class="grupo-desc">Oito textos, quase todos de acesso aberto e em português, para ir além dos casos: de onde veio a assessoria, como ela convive com a redação e o que a teoria diz sobre quem promove a notícia.</p>
+                <p class="ver-imagem"><span>No blog:</span> <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/2026/12/25/a-assessoria-de-imprensa-e-mais-velha-do-que-se-conta/">A assessoria de imprensa é mais velha do que se conta</a></p>
+                <div class="tabela-rolagem">
+                <table>
+                    <thead><tr><th>Leitura</th><th>Tema</th><th>Ano</th></tr></thead>
+                    <tbody>
+                        <tr><td><a href="#ribeiro-press-agents">Vasco Ribeiro, Os press agents como pioneiros da assessoria de imprensa</a></td><td>História da assessoria</td><td>2015</td></tr>
+                        <tr><td><a href="#ribeiro-pragmatismo">Vasco Ribeiro, O pragmatismo das fontes profissionais de informação</a></td><td>Os dois lados do balcão</td><td>2015</td></tr>
+                        <tr><td><a href="#toniolo-pereira">Bianca Toniolo e Nathalia Pereira, É ético o jornalista conciliar redação e assessoria?</a></td><td>Limites éticos</td><td>2020</td></tr>
+                        <tr><td><a href="#santanna">Francisco Sant'Anna, Mídia das fontes</a></td><td>O modelo brasileiro</td><td>Cerca de 2005</td></tr>
+                        <tr><td><a href="#pereira-tese">Luciana Azevedo Pereira, Assessoria de imprensa no Brasil (tese)</a></td><td>O modelo brasileiro</td><td>2022</td></tr>
+                        <tr><td><a href="#molotch-lester">Harvey Molotch e Marilyn Lester, As notícias como procedimento intencional</a></td><td>O que é notícia</td><td>1974</td></tr>
+                        <tr><td><a href="#henriques-santana">Márcio Simeone Henriques e Lidiane Sant'Ana, A construção da proximidade na comunicação pública</a></td><td>Redes sociais</td><td>2015</td></tr>
+                        <tr><td><a href="#machado-barichello">Jones Machado e Eugenia Barichello, Comunicação de crise em mídias sociais digitais</a></td><td>Gestão de crise</td><td>2015</td></tr>
+                    </tbody>
+                </table>
+                </div>
+
+                <article class="caso leitura" id="ribeiro-press-agents">
+                    <div class="case-meta">História da assessoria · artigo, 2015</div>
+                    <h3>Antes de Ivy Lee, os press agents</h3>
+                    <p><strong>O que é.</strong> Artigo curto (11 páginas), em português de Portugal e de acesso aberto, publicado na Revista Brasileira de História da Mídia. O pesquisador Vasco Ribeiro leu jornais e revistas americanos que circularam de 1830 a 1914.</p>
+                    <p><strong>O que defende.</strong> Que a assessoria de imprensa já funcionava quase um século antes de Ivy Lee. O empresário de circo P. T. Barnum plantava histórias nos jornais, algumas inventadas, para vender espetáculos; Amos Kendall cuidava da imprensa do presidente Andrew Jackson por volta de 1830; de Grover Cleveland a William Taft, os presidentes já tinham secretário de imprensa e distribuíam handouts, os avós do release. Por volta de 1900, o nome press agent começa a dar lugar a publicity e publicist, uma troca de rótulo para fugir da má fama. Antes da firma de Lee, já havia o Publicity Bureau, em Boston, e a Smith &amp; Walmer, em Washington. E a crítica era antiga: em 1907, um texto chamava o ofício de "mentiroso profissional". Fica uma pergunta boa: se a prática já existia, o que Ivy Lee inventou? A resposta do artigo aponta para o discurso da transparência, e não para a prática.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://www.unicentro.br/rbhm/ed08/artigos/01.pdf">o artigo em PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://doaj.org/article/251815abfd3549dbb2d512ef4a676d98">registro no DOAJ</a>. RIBEIRO, Vasco. Revista Brasileira de História da Mídia, v. 4, n. 2, p. 123-133, 2015.</p>
+                </article>
+
+                <article class="caso leitura" id="ribeiro-pragmatismo">
+                    <div class="case-meta">Os dois lados do balcão · artigo, 2015</div>
+                    <h3>Nem conspiração, nem inocência: o pragmatismo das fontes</h3>
+                    <p><strong>O que é.</strong> Artigo do mesmo Vasco Ribeiro na revista Organicom, da USP, com o subtítulo "perspectiva teórica não-conspirativa da relação entre assessores de imprensa e jornalistas". O autor foi assessor e diretor de comunicação na Assembleia da República portuguesa e no Parlamento Europeu antes de virar professor: escreve de quem conhece os dois lados do balcão.</p>
+                    <p><strong>O que defende.</strong> Que o assessor influencia a notícia não por conspiração, mas porque entrega material pronto e economiza o tempo do repórter, que continua com a última palavra. É uma simbiose com tensão: a fonte quer cobertura favorável, o jornalista quer o que foge da norma. Em poucas páginas, o texto apresenta clássicos da sociologia das fontes que raramente chegam à graduação: Herbert Gans e a "dança" entre fonte e repórter, Oscar Gandy e o "subsídio informativo" (a informação que a fonte entrega já pronta para baratear o trabalho da redação), Mark Fishman, Richard Ericson, Philip Schlesinger e o churnalism de Nick Davies (o jornalismo que só bate e reembala release). A conclusão: não há modelo rígido, há padrões, e a relação produtiva depende da credibilidade da fonte e da ética do jornalista. É a teoria por trás dos números da Pressmedia e da Muck Rack, nos achados acima.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://revistas.usp.br/organicom/article/view/139266">Organicom, v. 12, n. 22, p. 46-56, 2015</a>.</p>
+                </article>
+
+                <article class="caso leitura" id="toniolo-pereira">
+                    <div class="case-meta">Limites éticos · artigo, 2020</div>
+                    <h3>Repórter de manhã, assessor à tarde: pode?</h3>
+                    <p><strong>O que é.</strong> Artigo de Bianca Persici Toniolo e Nathalia de Pinho Pereira, da Universidade da Beira Interior, em Portugal, publicado na revista colombiana Escribanía, com versão em português.</p>
+                    <p><strong>O que defende.</strong> As autoras comparam Brasil e Portugal. Lá, o jornalista que vai trabalhar em assessoria precisa suspender a carteira profissional; aqui, a dupla jornada é permitida. Elas sustentam que acumular as duas funções é eticamente incompatível e se apoiam em autores como Eugênio Bucci e Jorge Duarte, no exemplo de Ivy Lee no acidente da Pennsylvania Railroad e numa analogia com o Estatuto da Advocacia (Lei 8.906/1994), que já proíbe ao advogado funções incompatíveis. Atribuem a tolerância brasileira aos salários baixos e às redações enxutas e propõem rever o Código de Ética dos Jornalistas Brasileiros, da Fenaj. Há quem defenda o contrário, e o texto é um bom ponto de partida para esse debate.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://core.ac.uk/download/385856512.pdf">versão em português, em PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://revistasum.umanizales.edu.co/index.php/escribania/article/view/3955">página da revista</a>. Escribanía, v. 18, n. 1, p. 13-26, 2020.</p>
+                </article>
+
+                <article class="caso leitura" id="santanna">
+                    <div class="case-meta">O modelo brasileiro · texto, cerca de 2005</div>
+                    <h3>Quando a fonte vira veículo: a mídia das fontes</h3>
+                    <p><strong>O que é.</strong> Texto de Francisco Sant'Anna disponível na Biblioteca On-line de Ciências da Comunicação, da Universidade da Beira Interior. Não traz data impressa; as referências mais recentes são de 2005, ano do livro de mesmo nome. Em 2009, o autor publicou pelo Senado Federal "Mídia das fontes: um novo ator no cenário jornalístico brasileiro".</p>
+                    <p><strong>O que defende.</strong> Que empresas, governos, ONGs e movimentos sociais passaram a ter seus próprios veículos (jornal, rádio, TV, agência de notícias) e a falar direto com o público, sem depender da imprensa. O autor chama isso de mídia das fontes, e o trabalho de quem faz esses veículos, de jornalismo das fontes. Os números contam a virada do mercado: em 1986, a comunicação institucional privada já empregava tantos jornalistas quanto todas as rádios, TVs, jornais e revistas juntos; em 2001, as assessorias e afins tinham 7.717 jornalistas com carteira assinada (36% do setor privado), sem contar cerca de 20 mil no setor público; e, de 2001 para 2002, o emprego no impresso caiu 18,55%, enquanto o das assessorias subiu 16,46%. É uma fotografia de duas décadas atrás, mas o movimento seguiu: em 2026, 70% dos jornalistas portugueses acham que já há mais assessores do que repórteres.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://arquivo.bocc.ubi.pt/pag/santanna-francisco-midia-fontes.pdf">o texto em PDF, na BOCC</a>.</p>
+                </article>
+
+                <article class="caso leitura" id="pereira-tese">
+                    <div class="case-meta">O modelo brasileiro · tese, 2022</div>
+                    <h3>A assessoria brasileira contada por quem a fez</h3>
+                    <p><strong>O que é.</strong> Tese de doutorado de Luciana Azevedo Pereira (PUC-Rio, 2022, 227 folhas), orientada por Tatiana Oliveira Siciliano, com o título "Assessoria de imprensa no Brasil: história, memória e transformações". Entre 2018 e 2022, a autora entrevistou 16 pioneiros e nomes do mercado, como Jorge Duarte, Maristela Mafei, Nemércio Nogueira e Hélio Doyle.</p>
+                    <p><strong>O que defende.</strong> É a história mais completa e recente da assessoria de imprensa no país. Passa por Ivy Lee, pelo primeiro departamento de relações públicas do Brasil (o da Light, em São Paulo, em 1914), pelo DIP de Getúlio Vargas (1939), pela ditadura e pelo estigma do "chapa branca" (o texto que só repete a versão oficial), pelo manual da Fenaj de 1986, que reservou a função a jornalistas, e pela explosão das agências de jornalistas entre 1985 e 2005. A tese central: no Brasil, a assessoria foi construída por jornalistas, e não por relações-públicas, e o mercado cresceu muito mais depressa que a lei e a academia, o que explica a tensão entre as duas profissões até hoje.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://www.maxwell.vrac.puc-rio.br/61117/61117.PDF">a tese em PDF, no repositório da PUC-Rio</a>.</p>
+                </article>
+
+                <article class="caso leitura" id="molotch-lester">
+                    <div class="case-meta">O que é notícia · artigo, 1974</div>
+                    <h3>Promotores de notícia: o assessor na teoria</h3>
+                    <p><strong>O que é.</strong> Artigo clássico dos sociólogos americanos Harvey Molotch e Marilyn Lester, publicado em 1974 na American Sociological Review com o título "News as purposive behavior". Em português, saiu como "As notícias como procedimento intencional" na coletânea "Jornalismo: questões, teorias e 'estórias'", organizada por Nelson Traquina; há tradução espanhola de acesso aberto.</p>
+                    <p><strong>O que defende.</strong> Que a notícia não é espelho do mundo, mas o resultado do que alguém quis tornar público. Há três personagens: os promotores (quem quer que o fato apareça, como o assessor, o político ou o morador que denuncia), os jornalistas, que selecionam e montam, e o público. E há quatro tipos de acontecimento: a rotina, planejada e promovida pelo próprio interessado, como a entrevista coletiva, que é a maior parte do noticiário; o acidente, o imprevisto que expõe o que a instituição preferia esconder; o escândalo, quando alguém de dentro revela algo contra a vontade do responsável; e o acaso. Os casos desta leva cabem nessa régua: a coletiva de um show é rotina; a saída das produtoras e a operação policial são acidentes.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://revistas.ucm.es/index.php/CIYC/article/view/CIYC0101110285A">tradução em espanhol, Cuadernos de Información y Comunicación, 2001</a>. Original: American Sociological Review, v. 39, n. 1, p. 101-112, 1974.</p>
+                </article>
+
+                <article class="caso leitura" id="henriques-santana">
+                    <div class="case-meta">Redes sociais · artigo, 2015</div>
+                    <h3>Como uma prefeitura ganha voz numa rede social</h3>
+                    <p><strong>O que é.</strong> Artigo de Márcio Simeone Henriques e Lidiane Ferreira Sant'Ana na Organicom sobre a página da Prefeitura de Curitiba no Facebook.</p>
+                    <p><strong>O que defende.</strong> Que um órgão público, impessoal por natureza, pode ganhar proximidade numa rede social, mas sem fórmula mágica. Curitiba apostou no tom informal e bem-humorado, numa mascote (a capivara) e em textos curtos com imagem (43 dos 50 posts analisados), e tinha o maior índice de engajamento entre as capitais brasileiras (0,18, contra 0,01 do Rio). Só que Lisboa engajava mais (0,29) com tom formal. E 86% das interações eram curtidas; comentários, só 3%. O texto é de 2015 e trata do Facebook; um bom exercício é comparar com o perfil atual da mesma prefeitura no Instagram.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://revistas.usp.br/organicom/article/view/139270">Organicom, v. 12, n. 22, p. 92-102, 2015</a>.</p>
+                </article>
+
+                <article class="caso leitura" id="machado-barichello">
+                    <div class="case-meta">Gestão de crise · artigo, 2015</div>
+                    <h3>Uma crise nas redes: a Petrobras na Lava Jato</h3>
+                    <p><strong>O que é.</strong> Artigo de Jones Machado e Eugenia Maria Mariano da Rocha Barichello, da UFSM, na Organicom. Os autores acompanharam por 60 dias, de 1º de janeiro a 1º de março de 2015, o que a Petrobras publicou no Twitter, no Facebook e no blog Fatos e Dados durante a crise aberta pela Operação Lava Jato.</p>
+                    <p><strong>O que defende.</strong> O blog virou a fonte central, para o público e para a imprensa: cerca de 185 posts, uns 30% sobre a investigação. No Twitter, foram cerca de 430 posts, quase todos de mão única. No Facebook, com mais de 1,5 milhão de seguidores, só uns 50, porque a página foi tomada por insultos e a empresa passou a moderar. A conclusão: a rede deixa a organização falar sem passar pela imprensa, mas a crise anda mais depressa ali, e é transparência e diálogo que reconstroem confiança. O caso interessa como conduta de comunicação, não pelo mérito da investigação.</p>
+                    <p class="case-sources">Onde ler: <a target="_blank" rel="noopener noreferrer" href="https://revistas.usp.br/organicom/article/view/139277">Organicom, v. 12, n. 22, p. 187-197, 2015</a>.</p>
+                </article>
+
+                <div class="leia-tambem lacunas">
+                    <div class="rotulo">Ainda em aberto</div>
+                    <p>Algumas pistas desta semana ficaram sem confirmação e, por isso, fora da página: os resultados finais de uma pesquisa da Press Manager com jornalistas de redações brasileiras (só foi encontrada uma prévia de dezembro de 2025); um caso brasileiro recente de release que virou matéria quase sem mudança; a nota da Prefeitura de Balneário Camboriú publicada no site oficial, a fonte primária do último achado; uma dissertação de 2015 que compara quanto dois jornais do interior paulista publicam de releases da prefeitura local; e um estudo acadêmico brasileiro recente sobre assessoria de imprensa e inteligência artificial. Se você tiver alguma dessas fontes, escreva.</p>
+                </div>
+            </section>
+
+            <aside class="leia-tambem" aria-label="No blog e na disciplina">
+                <div class="rotulo">No blog e na disciplina</div>
+                <p>Os textos do blog sobre o tema estão reunidos na tag <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/tag/jornalismo-e-assessoria-de-imprensa/">Jornalismo e Assessoria de Imprensa</a>.</p>
+                <p>Na sala de aula: <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/jornalismo-e-assessoria-de-imprensa-2027/">Jornalismo e Assessoria de Imprensa</a> · PUC-Campinas, 2027.</p>
+            </aside>
+
+            <p class="fecho">Conhece uma pesquisa, documento ou caso que ajude a entender o trabalho do jornalista do outro lado do balcão? Escreva para o autor pelo <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">site</a>.</p>
+        </main>
+
+        <footer>
+            <p>Assessoria de imprensa: o jornalista do outro lado do balcão · Artur Araújo · <a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/casos-gestao-crise.html">Arquivo de casos de crise</a> · <a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/guia-fontes-digitais.html">Guia de Fontes Digitais</a></p>
+            <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">↑</button>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('stat-rodadas').textContent = document.querySelectorAll('.rodada').length;
+        document.getElementById('stat-achados').textContent = document.querySelectorAll('.achado').length;
+        document.getElementById('stat-leituras').textContent = document.querySelectorAll('.leitura').length;
+        const topo = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => { topo.classList.toggle('show', window.pageYOffset > 300); });
+        topo.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
